@@ -32,7 +32,7 @@ Before starting, ensure the following are set up:
 
 1.  **Source Code Repository:** Clone the required GitHub repository:
     ```bash
-    git clone https://github.com/Raj-pro/CICD-pipeline-DevSecOps
+    git clone https://github.com/Singhadi27/CICD-pipeline-DevSecOps.git
     ```
 2.  **Environment:** An AWS EC2 instance, local server, or virtual machine with sufficient resources (e.g., Ubuntu/Debian based).
 3.  **Installed Tools:** The following tools need to be installed on the server where Jenkins will run or be accessible to Jenkins agents:
@@ -201,7 +201,7 @@ pipeline {
     stages {
         stage('Cone code from github') {
             steps {
-                git url: "https://github.com/Raj-pro/CICD-pipeline-DevSecOps.git" , branch: "main"
+                git url: "https://github.com/Singhadi27/CICD-pipeline-DevSecOps.git" , branch: "main"
             }
         }
 
@@ -241,5 +241,4 @@ pipeline {
     }
 }
 ```
-<img src="https://github.com/user-attachments/assets/91713f99-002f-489d-9c74-73079db3879a">
 <img src="https://github.com/user-attachments/assets/894259a1-54cf-4fdb-aa04-b96946726f44">
